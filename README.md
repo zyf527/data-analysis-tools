@@ -17,5 +17,5 @@
 - 支持保存多套本地核对模板
 - 自动生成 Excel 差异报告
 - 全程本地运行，适合敏感数据和离线环境
-  
-[描述](https://raw.githubusercontent.com/zyf527/data-analysis-tools/refs/heads/main/%E9%A6%96%E9%A1%B5%E6%88%AA%E5%9B%BE.png)
+
+./assets/image.png
