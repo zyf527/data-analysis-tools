@@ -18,7 +18,5 @@
 - 自动生成 Excel 差异报告
 - 全程本地运行，适合敏感数据和离线环境
 
-./assets/image.png
-
 
 ![img](https://raw.githubusercontent.com/zyf527/data-analysis-tools/refs/heads/main/image.png)
